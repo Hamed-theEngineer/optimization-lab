@@ -1,0 +1,32 @@
+id,city,province,lat,lon
+0,Tehran,Tehran,35.6892,51.389
+1,Tabriz,East Azerbaijan,38.0962,46.2738
+2,Urmia,West Azerbaijan,37.5527,45.0761
+3,Ardabil,Ardabil,38.2498,48.2933
+4,Rasht,Gilan,37.2808,49.5832
+5,Sari,Mazandaran,36.5633,53.0601
+6,Gorgan,Golestan,36.8427,54.4353
+7,Bojnord,North Khorasan,37.4747,57.329
+8,Mashhad,Razavi Khorasan,36.2605,59.6168
+9,Birjand,South Khorasan,32.8663,59.2211
+10,Semnan,Semnan,35.5769,53.392
+11,Qazvin,Qazvin,36.2797,50.0049
+12,Zanjan,Zanjan,36.6769,48.4963
+13,Sanandaj,Kurdistan,35.3219,46.9862
+14,Kermanshah,Kermanshah,34.3277,47.0778
+15,Ilam,Ilam,33.6374,46.4227
+16,Khorramabad,Lorestan,33.4878,48.3558
+17,Hamadan,Hamadan,34.7983,48.5148
+18,Arak,Markazi,34.0954,49.6892
+19,Qom,Qom,34.6399,50.8759
+20,Karaj,Alborz,35.84,50.9391
+21,Isfahan,Isfahan,32.6546,51.668
+22,Shahrekord,Chaharmahal and Bakhtiari,32.3256,50.8644
+23,Yasuj,Kohgiluyeh and Boyer-Ahmad,30.6682,51.588
+24,Ahvaz,Khuzestan,31.3183,48.6706
+25,Bushehr,Bushehr,28.9234,50.8203
+26,Shiraz,Fars,29.5918,52.5837
+27,Bandar Abbas,Hormozgan,27.1865,56.2808
+28,Kerman,Kerman,30.2839,57.0834
+29,Zahedan,Sistan and Baluchestan,29.4963,60.8629
+30,Yazd,Yazd,31.8974,54.3569
