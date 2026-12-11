@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "optlab"
+version = "0.1.0"
+description = "Tooling for the Optimization Lab: scaffold, check, catalog and publish algorithm examples to Kaggle"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["pyyaml>=6", "jsonschema>=4", "nbformat>=5"]
+
+[project.optional-dependencies]
+check = ["nbconvert>=7", "ipykernel>=6", "numpy", "pandas", "matplotlib", "pillow"]
+deploy = ["kaggle>=1.6"]
+dev = ["pytest"]
+all = ["optlab[check,deploy,dev]"]
+
+[project.scripts]
+optlab = "optlab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+optlab = ["schema/*.json", "templates/example/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
