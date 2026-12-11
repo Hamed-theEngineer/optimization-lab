@@ -1,0 +1,168 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Optimization Lab example manifest (example.yaml)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "summary",
+    "family",
+    "algorithm",
+    "problem",
+    "difficulty",
+    "tags",
+    "runtime_minutes",
+    "authors",
+    "license"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*/[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "family/slug, must equal the folder path under examples/"
+    },
+    "title": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9 .,+&:/()'-]{4,38}[A-Za-z0-9.)]$",
+      "description": "5 to 40 characters, no quotes or backslashes. Becomes the Kaggle notebook title ('Opt Lab - <title>')."
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 80,
+      "description": "One sentence. Used as the Kaggle dataset subtitle and in the catalog."
+    },
+    "family": {
+      "type": "string",
+      "enum": [
+        "swarm",
+        "evolutionary",
+        "trajectory",
+        "gradient",
+        "bayesian",
+        "ml-training",
+        "other"
+      ]
+    },
+    "algorithm": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "problem": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "intro",
+        "intermediate",
+        "advanced"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "minItems": 1,
+      "maxItems": 8,
+      "uniqueItems": true
+    },
+    "runtime_minutes": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 10,
+      "description": "Wall-clock time of Run All on Kaggle CPU. Hard limit 10."
+    },
+    "data": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true,
+      "description": "Files inside data/ that ship with the example."
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "license": {
+      "type": "string",
+      "enum": [
+        "MIT",
+        "Apache-2.0",
+        "BSD-3-Clause"
+      ],
+      "description": "License of the code."
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "stable"
+      ],
+      "default": "stable"
+    },
+    "kaggle": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Override the generated notebook title."
+        },
+        "dataset_slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "dataset_title": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 50
+        },
+        "dataset_license": {
+          "type": "string",
+          "default": "CC0-1.0"
+        },
+        "dataset_owner": {
+          "type": "string",
+          "description": "Only when attaching a dataset that belongs to another account."
+        },
+        "publish_dataset": {
+          "type": "boolean",
+          "default": true,
+          "description": "false = only attach the dataset, never upload it."
+        },
+        "is_private": {
+          "type": "boolean",
+          "default": false
+        },
+        "enable_internet": {
+          "type": "boolean",
+          "default": false
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Optional; must be valid Kaggle tags."
+        },
+        "dataset_subtitle": {
+          "type": "string",
+          "minLength": 20,
+          "maxLength": 80,
+          "description": "Kaggle dataset subtitle; defaults to a sentence built from the title."
+        }
+      }
+    }
+  }
+}

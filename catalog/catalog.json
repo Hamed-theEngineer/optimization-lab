@@ -1,0 +1,23 @@
+[
+  {
+    "id": "swarm/saco-tsp-iran",
+    "title": "S-ACO TSP on Iran Capitals",
+    "summary": "Pheromone-only ant colony search for a 31-city tour from Shiraz.",
+    "family": "swarm",
+    "algorithm": "saco",
+    "problem": "tsp",
+    "difficulty": "intro",
+    "tags": [
+      "aco",
+      "tsp",
+      "pheromone",
+      "metaheuristic"
+    ],
+    "runtime_minutes": 1,
+    "authors": [
+      "Hamed Mohamadi"
+    ],
+    "status": "stable",
+    "path": "examples/swarm/saco-tsp-iran"
+  }
+]

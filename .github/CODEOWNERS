@@ -1,0 +1,5 @@
+# Replace with real GitHub handles, one line per family, then enable "Require review from Code Owners".
+# *                     @your-github-username
+# /examples/swarm/      @swarm-maintainer
+# /examples/evolutionary/ @evolutionary-maintainer
+# /.github/             @your-github-username
